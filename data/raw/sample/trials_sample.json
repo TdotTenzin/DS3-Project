@@ -4,7 +4,7 @@
     "disease_id": "MONDO_0005192",
     "disease_name": "Exocrine pancreatic carcinoma",
     "trials_query": "pancreatic cancer",
-    "fetched_at": "2026-12-25T22:58:08.151378+00:00"
+    "fetched_at": "2026-12-26T00:54:39.233675+00:00"
   },
   "disease_studies": {
     "totalCount": 5173,

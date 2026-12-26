@@ -205,14 +205,16 @@ def main() -> None:
     table = build()
     table.to_parquet(FEATURE_TABLE, index=False)
 
-    with_drugs = int((table["n_compounds"] > 0).sum())
+    direct = int((table["n_compounds"] > 0).sum())
+    any_drug = int(((table["n_compounds"] + table["n_compounds_complex"]) > 0).sum())
     approved = int((table["max_clinical_phase"] >= 4).sum())
 
     print(f"\nBuilt feature table for {DISEASE_NAME}")
     print(f"  {len(table)} genes x {len(table.columns)} columns")
-    print(f"  {with_drugs} genes have at least one known drug in ChEMBL")
-    print(f"  {approved} of those have an approved drug (phase 4)")
-    print(f"  {len(table) - with_drugs} have none, which is the interesting group")
+    print(f"  {direct} genes have a drug acting on the protein itself")
+    print(f"  {any_drug} once drugs against a complex containing it are counted too")
+    print(f"  {approved} have a drug that reached approval (phase 4)")
+    print(f"  {len(table) - any_drug} have nothing at all, the interesting group")
     print(f"  saved to {FEATURE_TABLE.relative_to(FEATURE_TABLE.parents[2])}")
     print("\nNext:  make train")
 
