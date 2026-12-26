@@ -16,11 +16,13 @@ THE SCHEMA — the agreed columns of the target table:
   pathway_score       float   |
   animal_score        float   |
   literature_score    float  /
-  n_compounds         int    ChEMBL compounds, used for the LABEL not features
+  n_compounds         int    drugs on this protein alone, LABEL not features
+  n_compounds_complex int    drugs on a complex containing it, LABEL side
   max_clinical_phase  int    0-4, used for the LABEL not features
   n_trials            int    trial count, used for the LABEL not features
   clinical_score      float  Open Targets' own drug channel, LABEL side only
   drug_names          str    the drugs behind those numbers, for the app
+  drug_names_complex  str    the complex-level ones, kept visibly separate
 
 Why the split matters: if drug-derived columns are used as features AND as the
 label, the model is just copying a score that already exists. It will report an
@@ -67,7 +69,13 @@ DATATYPE_COLUMNS = {
 FEATURE_COLUMNS = list(DATATYPE_COLUMNS.values())
 
 # The columns used to decide what counts as a "good" target. Never features.
-LABEL_SOURCE_COLUMNS = ["n_compounds", "max_clinical_phase", "n_trials", "clinical_score"]
+LABEL_SOURCE_COLUMNS = [
+    "n_compounds",
+    "n_compounds_complex",
+    "max_clinical_phase",
+    "n_trials",
+    "clinical_score",
+]
 
 # Open Targets' drug channel. Named here, deliberately apart from
 # DATATYPE_COLUMNS above, so that nothing can sweep it into the features.
