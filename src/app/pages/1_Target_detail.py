@@ -56,19 +56,39 @@ st.caption(
     "model would be asked to predict."
 )
 
-drugs, phase, trials = st.columns(3)
-drugs.metric("Compounds in ChEMBL", int(row["n_compounds"]))
-phase.metric("Furthest phase reached", int(row["max_clinical_phase"]))
-trials.metric("Matching trials", int(row["n_trials"]))
+direct_col, complex_col, phase_col, trials_col = st.columns(4)
+direct_col.metric(
+    "Drugs on this protein",
+    int(row["n_compounds"]),
+    help="Recorded in ChEMBL as acting on this protein by itself.",
+)
+complex_col.metric(
+    "Drugs on a complex",
+    int(row["n_compounds_complex"]),
+    help="Acting on a larger machine this protein is part of. Weaker evidence "
+    "that *this* protein is the target, which is why it is counted separately.",
+)
+phase_col.metric("Furthest phase reached", int(row["max_clinical_phase"]))
+trials_col.metric("Matching trials", int(row["n_trials"]))
 
 names = str(row.get("drug_names") or "")
+complex_names = str(row.get("drug_names_complex") or "")
+
 if names:
-    st.write(f"**Drugs recorded against this protein:** {names}")
-else:
+    st.write(f"**Drugs acting on this protein:** {names}")
+
+if complex_names:
+    st.write(f"**Drugs acting on a complex containing it:** {complex_names}")
+    st.caption(
+        "These are shared with the other subunits of the same complex, so they "
+        "do not distinguish this protein from its partners."
+    )
+
+if not names and not complex_names:
     st.info(
-        "No drug in ChEMBL acts on this protein. That is not a gap in the data: "
-        "it is the signal. A gene with strong evidence and no drug is exactly "
-        "what this project is looking for.",
+        "No drug in ChEMBL acts on this protein, at either level. That is not a "
+        "gap in the data: it is the signal. A gene with strong evidence and no "
+        "drug is exactly what this project is looking for.",
         icon="🔍",
     )
 

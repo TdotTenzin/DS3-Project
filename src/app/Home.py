@@ -58,9 +58,12 @@ two.metric("Top score", f"{ranked['model_score'].max():.3f}")
 three.metric("Evidence channels", 6)
 four.metric(
     "With a known drug",
-    int((ranked["n_compounds"] > 0).sum()),
-    help="Genes ChEMBL records at least one drug against. The rest are the "
-    "ones nobody has tried yet, which is the group this project is looking at.",
+    int(((ranked["n_compounds"] + ranked["n_compounds_complex"]) > 0).sum()),
+    help="Genes with at least one drug in ChEMBL, counting drugs that act on a "
+    "complex the protein belongs to as well as drugs that act on it alone. "
+    f"Only {int((ranked['n_compounds'] > 0).sum())} have a drug on the protein "
+    "itself. The rest are the ones nobody has tried, which is the group this "
+    "project is looking at.",
 )
 
 st.divider()
@@ -72,11 +75,13 @@ how_many = st.slider("How many to show", 5, min(100, len(ranked)), min(20, len(r
 
 undrugged_only = st.checkbox(
     "Only genes with no known drug",
-    help="The genes nobody has developed a drug against. A high rank here is "
-    "the project's actual claim: evidence without anyone having acted on it.",
+    help="The genes nobody has developed a drug against, at either level. A "
+    "high rank here is the project's actual claim: evidence without anyone "
+    "having acted on it.",
 )
 
-shown = ranked[ranked["n_compounds"] == 0] if undrugged_only else ranked
+no_drug = (ranked["n_compounds"] + ranked["n_compounds_complex"]) == 0
+shown = ranked[no_drug] if undrugged_only else ranked
 
 st.dataframe(
     shown.head(how_many)[
