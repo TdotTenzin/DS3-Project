@@ -182,17 +182,23 @@ def fetch_target_compounds(uniprot_id: str, use_sample: bool | None = None) -> d
 
     Returns:
         {
-          "uniprot_id":         "P01116",
-          "chembl_target_ids":  ["CHEMBL2189121"],
-          "n_compounds":        2,
-          "max_clinical_phase": 4,
-          "drug_names":         ["SOTORASIB", "ADAGRASIB"],
-          "compounds":          [ {...one row per drug...} ],
+          "uniprot_id":          "P01116",
+          "chembl_target_ids":   ["CHEMBL2189121"],
+          "n_compounds":         2,      # acting on this protein alone
+          "n_compounds_complex": 0,      # acting on a complex containing it
+          "max_clinical_phase":  4,      # furthest any of them reached
+          "drug_names":          ["ADAGRASIB", "SOTORASIB"],
+          "drug_names_complex":  [],
+          "compounds":           [ {...one row per drug, with "evidence"...} ],
         }
 
     An empty-looking result is normal for an understudied protein, and is
     itself a useful signal: it is exactly the kind of gene this project claims
     to be looking for.
+
+    `max_clinical_phase` spans both kinds, because the question it answers is
+    "how far has anyone got with anything that hits this?". The two counts are
+    kept apart so you can always see which kind of evidence it rests on.
     """
     if use_sample is None:
         use_sample = USE_SAMPLE_DATA
@@ -204,33 +210,64 @@ def fetch_target_compounds(uniprot_id: str, use_sample: bool | None = None) -> d
     if not uniprot_id:
         return empty_summary(uniprot_id)
 
-    # Hop 1, keeping only the entry for this protein on its own.
-    targets = fetch_chembl_targets(uniprot_id)
-    single_protein_ids = [
-        t["target_chembl_id"]
-        for t in targets
-        if t.get("target_type") == "SINGLE PROTEIN" and t.get("organism") == "Homo sapiens"
+    # Hop 1: sort this protein's ChEMBL entries into direct and complex.
+    # Anything else (families, protein-protein interactions) is discarded.
+    targets = [
+        t for t in fetch_chembl_targets(uniprot_id) if t.get("organism") == "Homo sapiens"
     ]
-    if not single_protein_ids:
+    direct_ids = [
+        t["target_chembl_id"] for t in targets if t.get("target_type") in DIRECT_TARGET_TYPES
+    ]
+    complex_ids = [
+        t["target_chembl_id"] for t in targets if t.get("target_type") in COMPLEX_TARGET_TYPES
+    ]
+    if not direct_ids and not complex_ids:
         return empty_summary(uniprot_id)
 
-    # Hop 2.
-    mechanisms = fetch_mechanisms(single_protein_ids)
+    # Hops 2 and 3, run once for each kind of evidence.
+    direct = _compounds_for(direct_ids, "direct")
+    complexed = _compounds_for(complex_ids, "complex")
+
+    # A drug can be filed both ways. The stronger claim wins, so it is counted
+    # as direct and does not appear in the complex list as well.
+    for molecule_id in direct:
+        complexed.pop(molecule_id, None)
+
+    everything = list(direct.values()) + list(complexed.values())
+
+    return {
+        "uniprot_id": uniprot_id,
+        "chembl_target_ids": direct_ids,
+        "chembl_complex_target_ids": complex_ids,
+        "n_compounds": len(direct),
+        "n_compounds_complex": len(complexed),
+        "max_clinical_phase": max((c["max_phase"] for c in everything), default=0),
+        "drug_names": sorted({c["name"] for c in direct.values() if c["name"]}),
+        "drug_names_complex": sorted({c["name"] for c in complexed.values() if c["name"]}),
+        "compounds": everything,
+    }
+
+
+def _compounds_for(target_chembl_ids: list[str], evidence: str) -> dict[str, dict]:
+    """Mechanisms and molecule names for a set of ChEMBL targets, keyed by drug.
+
+    Keyed by molecule ID because one drug can act on a protein in more than
+    one recorded way, which would otherwise let it be counted twice.
+    """
+    if not target_chembl_ids:
+        return {}
+
+    mechanisms = fetch_mechanisms(target_chembl_ids)
     molecule_ids = [m["molecule_chembl_id"] for m in mechanisms if m.get("molecule_chembl_id")]
 
-    # Hop 3.
     molecules = fetch_molecules(molecule_ids)
     names = {m["molecule_chembl_id"]: m.get("pref_name") for m in molecules}
     phases = {m["molecule_chembl_id"]: _to_phase(m.get("max_phase")) for m in molecules}
 
-    compounds = {}
+    compounds: dict[str, dict] = {}
     for mechanism in mechanisms:
         molecule_id = mechanism.get("molecule_chembl_id")
-        if not molecule_id:
-            continue
-        # One drug can act on a protein in more than one recorded way, which
-        # would otherwise let it be counted twice.
-        if molecule_id in compounds:
+        if not molecule_id or molecule_id in compounds:
             continue
         compounds[molecule_id] = {
             "molecule_chembl_id": molecule_id,
@@ -238,17 +275,9 @@ def fetch_target_compounds(uniprot_id: str, use_sample: bool | None = None) -> d
             "max_phase": max(_to_phase(mechanism.get("max_phase")), phases.get(molecule_id, 0)),
             "action_type": mechanism.get("action_type"),
             "mechanism_of_action": mechanism.get("mechanism_of_action"),
+            "evidence": evidence,
         }
-
-    rows = list(compounds.values())
-    return {
-        "uniprot_id": uniprot_id,
-        "chembl_target_ids": single_protein_ids,
-        "n_compounds": len(rows),
-        "max_clinical_phase": max((c["max_phase"] for c in rows), default=0),
-        "drug_names": sorted({c["name"] for c in rows if c["name"]}),
-        "compounds": rows,
-    }
+    return compounds
 
 
 if __name__ == "__main__":
@@ -258,11 +287,12 @@ if __name__ == "__main__":
     summary = fetch_target_compounds(accession)
 
     print(
-        f"{accession}: {summary['n_compounds']} compounds, "
+        f"{accession}: {summary['n_compounds']} direct, "
+        f"{summary['n_compounds_complex']} via a complex, "
         f"max phase {summary['max_clinical_phase']}"
     )
-    for compound in summary["compounds"][:10]:
+    for compound in summary["compounds"][:15]:
         print(
-            f"  {str(compound['name']):<28} phase {compound['max_phase']}  "
-            f"{compound['action_type']}"
+            f"  {str(compound['name']):<28} phase {compound['max_phase']:<2} "
+            f"{compound['evidence']:<8} {compound['action_type']}"
         )
