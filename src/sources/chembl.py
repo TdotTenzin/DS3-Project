@@ -7,10 +7,29 @@ Getting from a gene to its drugs takes three hops, and it is worth knowing why
 rather than treating it as magic:
 
   1. UniProt accession  ->  ChEMBL target IDs.
-     One protein can appear in ChEMBL several times: once on its own ("SINGLE
-     PROTEIN"), and again inside protein families and protein-protein complexes.
-     We keep only the SINGLE PROTEIN entry, because a drug recorded against the
-     whole RAS family is not evidence about KRAS specifically.
+     One protein appears in ChEMBL several times: on its own ("SINGLE
+     PROTEIN"), inside protein complexes, and inside protein families. Which
+     of those count as evidence about *this* gene is a real judgement call,
+     and getting it wrong in either direction distorts the headline result.
+
+     We keep two separate counts rather than one, because the honest answer is
+     that these are different kinds of evidence:
+
+       direct   SINGLE PROTEIN entries. A drug recorded as acting on this
+                protein, by itself. The strong form of the claim.
+
+       complex  PROTEIN COMPLEX and PROTEIN COMPLEX GROUP entries. The drug
+                acts on a machine this protein is part of. Gemcitabine is the
+                example that matters here: ChEMBL files it against
+                ribonucleotide reductase, the two-subunit enzyme, not against
+                RRM1 alone. Counting it as "a drug for RRM1" overstates things;
+                counting it as nothing at all hides the standard chemotherapy
+                for pancreatic cancer. So it is counted, separately.
+
+     PROTEIN FAMILY entries are always discarded: a drug filed against "RAS"
+     is not evidence about KRAS specifically. So are PROTEIN-PROTEIN
+     INTERACTION and CHIMERIC PROTEIN entries, which describe something other
+     than this protein being drugged.
 
   2. ChEMBL target ID  ->  mechanisms.
      The `mechanism` table is the curated "this drug acts on this protein, and
@@ -42,6 +61,10 @@ from src.sources import http
 from src.sources.cache import read_cache, write_cache
 
 SAMPLE_FILE = SAMPLE_DIR / "chembl_sample.json"
+
+# ChEMBL's target_type values, sorted into what they mean for us.
+DIRECT_TARGET_TYPES = {"SINGLE PROTEIN"}
+COMPLEX_TARGET_TYPES = {"PROTEIN COMPLEX", "PROTEIN COMPLEX GROUP"}
 
 
 def _to_phase(value) -> int:
@@ -144,9 +167,12 @@ def empty_summary(uniprot_id: str | None) -> dict:
     return {
         "uniprot_id": uniprot_id,
         "chembl_target_ids": [],
+        "chembl_complex_target_ids": [],
         "n_compounds": 0,
+        "n_compounds_complex": 0,
         "max_clinical_phase": 0,
         "drug_names": [],
+        "drug_names_complex": [],
         "compounds": [],
     }
 
