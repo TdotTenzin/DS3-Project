@@ -50,7 +50,7 @@ from src.config import (
     ensure_dirs,
 )
 from src.ids.mapping import build_id_table, safe_merge
-from src.sources.chembl import fetch_target_compounds
+from src.sources.chembl import empty_summary, fetch_target_compounds
 from src.sources.opentargets import fetch_associated_targets
 from src.sources.trials import count_trials_for_drugs
 
@@ -115,28 +115,37 @@ def add_drug_evidence(table: pd.DataFrame, condition: str) -> pd.DataFrame:
         summary = fetch_target_compounds(uniprot) if uniprot else None
 
         if summary is None:
-            summary = {"n_compounds": 0, "max_clinical_phase": 0, "drug_names": []}
+            summary = empty_summary(uniprot)
 
-        drug_names = summary.get("drug_names", [])
-        n_trials = count_trials_for_drugs(condition, drug_names)
+        direct_names = summary.get("drug_names", [])
+        complex_names = summary.get("drug_names_complex", [])
+
+        # Trials are counted over both kinds. The question "how much clinical
+        # activity touches this protein" is not answered by ignoring the drug
+        # that hits the machine it sits in.
+        n_trials = count_trials_for_drugs(condition, direct_names + complex_names)
 
         records.append(
             {
                 "ensembl_id": row.ensembl_id,
                 "n_compounds": int(summary.get("n_compounds", 0)),
+                "n_compounds_complex": int(summary.get("n_compounds_complex", 0)),
                 "max_clinical_phase": int(summary.get("max_clinical_phase", 0)),
                 "n_trials": int(n_trials),
                 # Stored as one string rather than a list, because a list in a
                 # spreadsheet column is awkward for everyone downstream.
-                "drug_names": ", ".join(drug_names),
+                "drug_names": ", ".join(direct_names),
+                "drug_names_complex": ", ".join(complex_names),
             }
         )
 
+        latest = records[-1]
         print(
             f"    {position:>3}/{len(table)}  {str(row.symbol):<10} "
-            f"{records[-1]['n_compounds']:>3} drugs, "
-            f"phase {records[-1]['max_clinical_phase']}, "
-            f"{records[-1]['n_trials']:>4} trials",
+            f"{latest['n_compounds']:>3} direct "
+            f"{latest['n_compounds_complex']:>3} complex, "
+            f"phase {latest['max_clinical_phase']}, "
+            f"{latest['n_trials']:>4} trials",
             flush=True,
         )
 
@@ -181,8 +190,9 @@ def build(with_drug_evidence: bool = True) -> pd.DataFrame:
     for column in LABEL_SOURCE_COLUMNS:
         if column not in table.columns:
             table[column] = 0
-    if "drug_names" not in table.columns:
-        table["drug_names"] = ""
+    for column in ("drug_names", "drug_names_complex"):
+        if column not in table.columns:
+            table[column] = ""
 
     # A safety check that would have caught a silent join failure.
     assert table["ensembl_id"].is_unique, "Duplicate genes in the feature table"
