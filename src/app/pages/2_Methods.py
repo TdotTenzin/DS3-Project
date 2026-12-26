@@ -66,6 +66,11 @@ PROVENANCE = [
         "UniProt accession → ChEMBL target → curated `mechanism` records",
     ),
     (
+        "`n_compounds_complex`, `drug_names_complex`",
+        "ChEMBL",
+        "the same, for drugs filed against a complex containing the protein",
+    ),
+    (
         "`n_trials`",
         "ClinicalTrials.gov v2",
         f'trials for "{DISEASE_TRIALS_QUERY}" naming any of the gene\'s drugs',
@@ -108,10 +113,22 @@ st.markdown(
   compound someone measured once and never followed up does not appear. This is
   a deliberate trade: the alternative table returns tens of thousands of rows
   of noise per well-studied gene.
-- **Only the protein counts, not the family.** Drugs recorded against a protein
-  family or a protein complex are discarded, because a drug against "RAS" is
-  not evidence about KRAS specifically. This is conservative and will miss some
-  real activity.
+- **Drugs against a complex are counted separately, and are weaker evidence.**
+  ChEMBL files some drugs against a multi-protein machine rather than against
+  one protein. Gemcitabine, the standard chemotherapy for pancreatic cancer, is
+  filed against ribonucleotide reductase — the enzyme — not against RRM1, the
+  subunit. Those drugs appear in `n_compounds_complex`, never in `n_compounds`,
+  because they do not show that *this* protein is the thing being hit. Every
+  subunit of the same complex gets the same list, so the evidence cannot
+  distinguish between them.
+- **Drugs against a protein *family* are discarded entirely.** A compound filed
+  against "RAS" is not evidence about KRAS specifically. This is deliberately
+  conservative and will miss some real activity.
+- **One famous drug can dominate the trial counts.** RRM1, RRM2 and RRM2B each
+  show over a thousand matching trials, because gemcitabine appears in most
+  pancreatic cancer trials and all three are subunits of its target. That
+  number is real but it says far more about gemcitabine than about those three
+  genes. Treat a large `n_trials` as a flag to go and look, not as a finding.
 - **Open Targets' `clinical` channel is excluded from the features on purpose.**
   It is built from known drugs, so using it to predict known drugs would be
   circular. It is kept in the table as `clinical_score` so you can see it.

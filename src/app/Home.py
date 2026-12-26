@@ -95,6 +95,7 @@ st.dataframe(
             "somatic_score",
             "expression_score",
             "n_compounds",
+            "n_compounds_complex",
             "max_clinical_phase",
             "n_trials",
             "ensembl_id",

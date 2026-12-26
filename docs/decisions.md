@@ -8,6 +8,39 @@ Newest at the top.
 
 ---
 
+## 2026-12-25 — Complex-level drugs counted, in their own column
+
+**What:** `n_compounds_complex` and `drug_names_complex` added. Drugs filed
+against a PROTEIN COMPLEX or PROTEIN COMPLEX GROUP containing the protein are
+now counted there. `n_compounds` still means drugs on the protein alone.
+PROTEIN FAMILY, PROTEIN-PROTEIN INTERACTION and CHIMERIC PROTEIN entries are
+still discarded.
+
+**Why:** The earlier "SINGLE PROTEIN only" rule was too strict and was quietly
+losing real drugs. ChEMBL files gemcitabine — the standard chemotherapy for
+pancreatic cancer — against ribonucleotide reductase, the two-subunit enzyme,
+not against RRM1. The old code returned zero drugs for RRM1, which was wrong in
+a way that flattered the headline finding.
+
+**Why two columns rather than one:** the complex for RRM1 contains three
+proteins, so a drug against it is genuinely not proof that RRM1 is the target.
+Folding those into `n_compounds` would have overstated things as badly as
+dropping them understated things. Two columns leave the judgement visible to
+whoever reads the table, rather than buried in this file.
+
+**Effect on the headline number:** genes in the top 50 with any known drug went
+from 10 to 13. Not the large correction expected: most of the DNA polymerase
+subunits turn out to have no ChEMBL drug at any level, so the gap with Open
+Targets' `clinical` channel (21 genes) is mostly a difference in what the two
+sources count as clinical evidence, not a bug.
+
+**Found as a side effect:** RRM1, RRM2 and RRM2B now report over a thousand
+matching trials each, because gemcitabine is in most pancreatic cancer trials.
+The number is correct and close to useless as a per-gene signal. Written up on
+the methods page rather than silently capped.
+
+---
+
 ## 2026-12-25 — Project scaffolding created
 
 **What:** Repo structure, pinned environment, Makefile, cached API clients,
@@ -68,9 +101,10 @@ PROTEIN entries only) → curated `mechanism` records → molecule names → tri
 naming those drugs. Each hop is a separate cached call, so a failure is
 visible rather than silent.
 
-**The one real judgement call:** drugs recorded against a protein *family* or a
-protein-protein complex are discarded, so a compound filed against "RAS" does
-not count as evidence about KRAS. This undercounts rather than overcounts.
+**The one real judgement call:** drugs recorded against a protein *family* are
+discarded, so a compound filed against "RAS" does not count as evidence about
+KRAS. This undercounts rather than overcounts. See the entry below, which
+revises how complexes are treated.
 
 **Checked:** the result is recognisably correct. KRAS returns adagrasib and
 sotorasib, CDK6 returns ribociclib and abemaciclib, and BRCA2 correctly returns
