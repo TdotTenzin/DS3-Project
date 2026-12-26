@@ -65,7 +65,8 @@ def main() -> None:
         # Save the trial query under exactly the expression the pipeline will
         # ask for later, so offline mode finds it rather than quietly
         # returning zero.
-        names = summary["drug_names"]
+        # Both kinds of drug name, exactly as add_drug_evidence combines them.
+        names = summary["drug_names"] + summary["drug_names_complex"]
         if names:
             capped = sorted(names)[: trials.TRIALS_MAX_DRUG_NAMES]
             expression = " OR ".join(f'"{name}"' for name in capped)
