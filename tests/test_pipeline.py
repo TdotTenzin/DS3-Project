@@ -95,7 +95,26 @@ def test_genes_without_drugs_have_no_trials(table):
     """The gene-to-trial link runs through drug names. No name, no trials.
 
     Anything else would mean trials being counted for a gene we cannot name a
-    drug for, which would be a number with nothing behind it.
+    drug for, which would be a number with nothing behind it. Both kinds of
+    name count here, because both are used to search the trial registry.
     """
-    nameless = table[table["drug_names"] == ""]
+    nameless = table[(table["drug_names"] == "") & (table["drug_names_complex"] == "")]
     assert (nameless["n_trials"] == 0).all()
+
+
+def test_complex_evidence_is_counted_separately_from_direct(table):
+    """A drug on a complex is weaker evidence than a drug on the protein.
+
+    They stay in two columns so nobody has to take it on trust that the
+    distinction was made. RRM1 is the case that motivated this: ChEMBL files
+    gemcitabine against ribonucleotide reductase, the two-subunit enzyme, and
+    the old code dropped it entirely.
+    """
+    assert "n_compounds_complex" in table.columns
+
+    rrm1 = table[table["symbol"] == "RRM1"]
+    if len(rrm1):  # only meaningful while pancreatic cancer is the disease
+        row = rrm1.iloc[0]
+        assert row["n_compounds"] == 0, "no drug acts on RRM1 alone"
+        assert row["n_compounds_complex"] > 0, "but several act on the complex"
+        assert "GEMCITABINE" in row["drug_names_complex"].upper()

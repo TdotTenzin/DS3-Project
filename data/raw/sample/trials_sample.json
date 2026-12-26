@@ -4,7 +4,7 @@
     "disease_id": "MONDO_0005192",
     "disease_name": "Exocrine pancreatic carcinoma",
     "trials_query": "pancreatic cancer",
-    "fetched_at": "2026-12-26T00:54:39.233675+00:00"
+    "fetched_at": "2026-12-26T00:55:35.857507+00:00"
   },
   "disease_studies": {
     "totalCount": 5173,
@@ -1064,6 +1064,60 @@
       "totalCount": 0,
       "studies": []
     },
+    "\"CLOFARABINE\" OR \"FLUDARABINE PHOSPHATE\" OR \"GALLIUM NITRATE\" OR \"GEMCITABINE HYDROCHLORIDE\" OR \"HYDROXYUREA\" OR \"MOTEXAFIN GADOLINIUM\" OR \"TEZACITABINE\"": {
+      "totalCount": 1251,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT01389440",
+              "briefTitle": "Efficacy and Safety of a Neoadjuvant Treatment in Pancreatic Cancer"
+            },
+            "statusModule": {
+              "overallStatus": "COMPLETED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Grupo Espanol Multidisciplinario del Cancer Digestivo"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE2"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4cmDqWtA"
+    },
+    "\"CLOFARABINE\" OR \"FLUDARABINE PHOSPHATE\" OR \"GALLIUM NITRATE\" OR \"GEMCITABINE HYDROCHLORIDE\" OR \"HYDROXYUREA\" OR \"MOTEXAFIN GADOLINIUM\" OR \"TEZACITABINE\" OR \"TRIAPINE\"": {
+      "totalCount": 1253,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT01389440",
+              "briefTitle": "Efficacy and Safety of a Neoadjuvant Treatment in Pancreatic Cancer"
+            },
+            "statusModule": {
+              "overallStatus": "COMPLETED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Grupo Espanol Multidisciplinario del Cancer Digestivo"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE2"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4cmDqWtA"
+    },
     "\"DIBOTERMIN ALFA\"": {
       "totalCount": 0,
       "studies": []
@@ -1184,8 +1238,8 @@
       "totalCount": 0,
       "studies": []
     },
-    "\"ABEMACICLIB\" OR \"ALVOCIDIB\" OR \"RIBOCICLIB\" OR \"RIBOCICLIB SUCCINATE\" OR \"TRILACICLIB\" OR \"TRILACICLIB DIHYDROCHLORIDE\" OR \"UCN-01\"": {
-      "totalCount": 16,
+    "\"ABEMACICLIB\" OR \"ALVOCIDIB\" OR \"PALBOCICLIB\" OR \"RIBOCICLIB\" OR \"RIBOCICLIB SUCCINATE\" OR \"TRILACICLIB\" OR \"TRILACICLIB DIHYDROCHLORIDE\" OR \"UCN-01\"": {
+      "totalCount": 25,
       "studies": [
         {
           "protocolSection": {
