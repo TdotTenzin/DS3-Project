@@ -1,0 +1,24 @@
+# Files git should ignore (not upload to GitHub).
+
+# Raw downloads: large, re-fetchable, not worth storing in git.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/sample/
+
+# Python noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrets. Never commit a real .env
+.env
+
+# Mac noise
+.DS_Store
+
+# Notebook checkpoints
+.ipynb_checkpoints/

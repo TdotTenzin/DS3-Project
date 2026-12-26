@@ -1,0 +1,242 @@
+"""ChEMBL: known drugs against a protein, and how far they got in development.
+
+ChEMBL speaks UniProt accessions (like P01116), not Ensembl gene IDs, which is
+why src/ids/ exists.
+
+Getting from a gene to its drugs takes three hops, and it is worth knowing why
+rather than treating it as magic:
+
+  1. UniProt accession  ->  ChEMBL target IDs.
+     One protein can appear in ChEMBL several times: once on its own ("SINGLE
+     PROTEIN"), and again inside protein families and protein-protein complexes.
+     We keep only the SINGLE PROTEIN entry, because a drug recorded against the
+     whole RAS family is not evidence about KRAS specifically.
+
+  2. ChEMBL target ID  ->  mechanisms.
+     The `mechanism` table is the curated "this drug acts on this protein, and
+     here is how" list. It is much smaller and much cleaner than the `activity`
+     table, which holds every measurement anyone ever published.
+
+  3. Molecule IDs  ->  names and development phase.
+     We need the names to search ClinicalTrials.gov, which knows drug names and
+     not gene IDs.
+
+The roadmap warns that an unfiltered activity pull on a well-studied target
+returns tens of thousands of rows. Using `mechanism` instead of `activity`, and
+filtering at the request rather than afterwards, is how that is avoided here.
+
+    python -m src.sources.chembl P01116
+
+Max phase, in ChEMBL's numbering:
+    0 = preclinical, no clinical trials recorded
+    1, 2, 3 = clinical trial phases
+    4 = approved for use in patients
+"""
+
+from __future__ import annotations
+
+import json
+
+from src.config import CHEMBL_BASE, CHEMBL_PAGE_LIMIT, SAMPLE_DIR, USE_SAMPLE_DATA
+from src.sources import http
+from src.sources.cache import read_cache, write_cache
+
+SAMPLE_FILE = SAMPLE_DIR / "chembl_sample.json"
+
+
+def _to_phase(value) -> int:
+    """ChEMBL writes the phase as 4, "4", "4.0" or null depending on the table.
+
+    Turn all of those into a plain integer, and anything unparseable into 0.
+    """
+    if value is None:
+        return 0
+    try:
+        return int(float(value))
+    except (TypeError, ValueError):
+        return 0
+
+
+def fetch_chembl_targets(uniprot_id: str) -> list[dict]:
+    """Step 1: every ChEMBL target entry that contains this protein."""
+    request = {"endpoint": "target", "accession": uniprot_id}
+
+    cached = read_cache("chembl", request)
+    if cached is not None:
+        return cached.get("targets", [])
+
+    response = http.get(
+        f"{CHEMBL_BASE}/target",
+        params={
+            "target_components__accession": uniprot_id,
+            "format": "json",
+            "limit": 50,
+        },
+    )
+    data = response.json()
+    write_cache("chembl", request, data)
+    return data.get("targets", [])
+
+
+def fetch_mechanisms(target_chembl_ids: list[str]) -> list[dict]:
+    """Step 2: the curated drug-acts-on-protein records for these targets."""
+    if not target_chembl_ids:
+        return []
+
+    joined = ",".join(sorted(target_chembl_ids))
+    request = {"endpoint": "mechanism", "target_chembl_id__in": joined}
+
+    cached = read_cache("chembl", request)
+    if cached is not None:
+        return cached.get("mechanisms", [])
+
+    response = http.get(
+        f"{CHEMBL_BASE}/mechanism",
+        params={
+            "target_chembl_id__in": joined,
+            "format": "json",
+            "limit": CHEMBL_PAGE_LIMIT,
+        },
+    )
+    data = response.json()
+    write_cache("chembl", request, data)
+    return data.get("mechanisms", [])
+
+
+def fetch_molecules(molecule_chembl_ids: list[str]) -> list[dict]:
+    """Step 3: names and development phase for a batch of molecules.
+
+    Asked for in one batched request rather than one request per molecule,
+    which turns fifty calls into one.
+    """
+    if not molecule_chembl_ids:
+        return []
+
+    joined = ",".join(sorted(set(molecule_chembl_ids)))
+    request = {"endpoint": "molecule", "molecule_chembl_id__in": joined}
+
+    cached = read_cache("chembl", request)
+    if cached is not None:
+        return cached.get("molecules", [])
+
+    response = http.get(
+        f"{CHEMBL_BASE}/molecule",
+        params={
+            "molecule_chembl_id__in": joined,
+            "format": "json",
+            "limit": CHEMBL_PAGE_LIMIT,
+            # Only the fields we use. Asking for less makes the reply far
+            # smaller: a full molecule record includes its chemical structure.
+            "only": "molecule_chembl_id,pref_name,max_phase",
+        },
+    )
+    data = response.json()
+    write_cache("chembl", request, data)
+    return data.get("molecules", [])
+
+
+def empty_summary(uniprot_id: str | None) -> dict:
+    """What we return for a protein ChEMBL has never heard of. Zeros, not None.
+
+    Returning the same shape every time means nothing downstream has to ask
+    "did this work?" before using the answer.
+    """
+    return {
+        "uniprot_id": uniprot_id,
+        "chembl_target_ids": [],
+        "n_compounds": 0,
+        "max_clinical_phase": 0,
+        "drug_names": [],
+        "compounds": [],
+    }
+
+
+def fetch_target_compounds(uniprot_id: str, use_sample: bool | None = None) -> dict:
+    """All three hops at once: one protein in, a tidy summary out.
+
+    Returns:
+        {
+          "uniprot_id":         "P01116",
+          "chembl_target_ids":  ["CHEMBL2189121"],
+          "n_compounds":        2,
+          "max_clinical_phase": 4,
+          "drug_names":         ["SOTORASIB", "ADAGRASIB"],
+          "compounds":          [ {...one row per drug...} ],
+        }
+
+    An empty-looking result is normal for an understudied protein, and is
+    itself a useful signal: it is exactly the kind of gene this project claims
+    to be looking for.
+    """
+    if use_sample is None:
+        use_sample = USE_SAMPLE_DATA
+
+    if use_sample:
+        snapshot = json.loads(SAMPLE_FILE.read_text())
+        return snapshot.get(uniprot_id, empty_summary(uniprot_id))
+
+    if not uniprot_id:
+        return empty_summary(uniprot_id)
+
+    # Hop 1, keeping only the entry for this protein on its own.
+    targets = fetch_chembl_targets(uniprot_id)
+    single_protein_ids = [
+        t["target_chembl_id"]
+        for t in targets
+        if t.get("target_type") == "SINGLE PROTEIN" and t.get("organism") == "Homo sapiens"
+    ]
+    if not single_protein_ids:
+        return empty_summary(uniprot_id)
+
+    # Hop 2.
+    mechanisms = fetch_mechanisms(single_protein_ids)
+    molecule_ids = [m["molecule_chembl_id"] for m in mechanisms if m.get("molecule_chembl_id")]
+
+    # Hop 3.
+    molecules = fetch_molecules(molecule_ids)
+    names = {m["molecule_chembl_id"]: m.get("pref_name") for m in molecules}
+    phases = {m["molecule_chembl_id"]: _to_phase(m.get("max_phase")) for m in molecules}
+
+    compounds = {}
+    for mechanism in mechanisms:
+        molecule_id = mechanism.get("molecule_chembl_id")
+        if not molecule_id:
+            continue
+        # One drug can act on a protein in more than one recorded way, which
+        # would otherwise let it be counted twice.
+        if molecule_id in compounds:
+            continue
+        compounds[molecule_id] = {
+            "molecule_chembl_id": molecule_id,
+            "name": names.get(molecule_id),
+            "max_phase": max(_to_phase(mechanism.get("max_phase")), phases.get(molecule_id, 0)),
+            "action_type": mechanism.get("action_type"),
+            "mechanism_of_action": mechanism.get("mechanism_of_action"),
+        }
+
+    rows = list(compounds.values())
+    return {
+        "uniprot_id": uniprot_id,
+        "chembl_target_ids": single_protein_ids,
+        "n_compounds": len(rows),
+        "max_clinical_phase": max((c["max_phase"] for c in rows), default=0),
+        "drug_names": sorted({c["name"] for c in rows if c["name"]}),
+        "compounds": rows,
+    }
+
+
+if __name__ == "__main__":
+    import sys
+
+    accession = sys.argv[1] if len(sys.argv) > 1 else "P01116"
+    summary = fetch_target_compounds(accession)
+
+    print(
+        f"{accession}: {summary['n_compounds']} compounds, "
+        f"max phase {summary['max_clinical_phase']}"
+    )
+    for compound in summary["compounds"][:10]:
+        print(
+            f"  {str(compound['name']):<28} phase {compound['max_phase']}  "
+            f"{compound['action_type']}"
+        )

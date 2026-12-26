@@ -1,0 +1,1460 @@
+{
+  "P01116": {
+    "uniprot_id": "P01116",
+    "chembl_target_ids": [
+      "CHEMBL2189121"
+    ],
+    "n_compounds": 2,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "ADAGRASIB",
+      "SOTORASIB"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL4535757",
+        "name": "SOTORASIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "GTPase KRas inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4594350",
+        "name": "ADAGRASIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "GTPase KRas inhibitor"
+      }
+    ]
+  },
+  "P04637": {
+    "uniprot_id": "P04637",
+    "chembl_target_ids": [
+      "CHEMBL4096"
+    ],
+    "n_compounds": 2,
+    "max_clinical_phase": 3,
+    "drug_names": [
+      "CONTUSUGENE LADENOVEC",
+      "EPRENETAPOPT"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL2108585",
+        "name": "CONTUSUGENE LADENOVEC",
+        "max_phase": 2,
+        "action_type": "EXOGENOUS GENE",
+        "mechanism_of_action": "Cellular tumor antigen p53 exogenous gene"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3186011",
+        "name": "EPRENETAPOPT",
+        "max_phase": 3,
+        "action_type": "STABILISER",
+        "mechanism_of_action": "Cellular tumor antigen p53 stabiliser"
+      }
+    ]
+  },
+  "Q86YC2": {
+    "uniprot_id": "Q86YC2",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q13485": {
+    "uniprot_id": "Q13485",
+    "chembl_target_ids": [
+      "CHEMBL5725109"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P51587": {
+    "uniprot_id": "P51587",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q15831": {
+    "uniprot_id": "Q15831",
+    "chembl_target_ids": [
+      "CHEMBL5606"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P42771": {
+    "uniprot_id": "P42771",
+    "chembl_target_ids": [
+      "CHEMBL4680027"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P28340": {
+    "uniprot_id": "P28340",
+    "chembl_target_ids": [
+      "CHEMBL2735"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P38398": {
+    "uniprot_id": "P38398",
+    "chembl_target_ids": [
+      "CHEMBL5990"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q68DV7": {
+    "uniprot_id": "Q68DV7",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q13315": {
+    "uniprot_id": "Q13315",
+    "chembl_target_ids": [
+      "CHEMBL3797"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q07864": {
+    "uniprot_id": "Q07864",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O14497": {
+    "uniprot_id": "O14497",
+    "chembl_target_ids": [
+      "CHEMBL6066172"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P37173": {
+    "uniprot_id": "P37173",
+    "chembl_target_ids": [
+      "CHEMBL4267"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O95467": {
+    "uniprot_id": "O95467",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P31350": {
+    "uniprot_id": "P31350",
+    "chembl_target_ids": [
+      "CHEMBL1954"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P23921": {
+    "uniprot_id": "P23921",
+    "chembl_target_ids": [
+      "CHEMBL1830"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q8NEZ4": {
+    "uniprot_id": "Q8NEZ4",
+    "chembl_target_ids": [
+      "CHEMBL2189113"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P98175": {
+    "uniprot_id": "P98175",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P49643": {
+    "uniprot_id": "P49643",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P49005": {
+    "uniprot_id": "P49005",
+    "chembl_target_ids": [
+      "CHEMBL2763"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P56282": {
+    "uniprot_id": "P56282",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P09884": {
+    "uniprot_id": "P09884",
+    "chembl_target_ids": [
+      "CHEMBL1828"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q14181": {
+    "uniprot_id": "Q14181",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q9HCU8": {
+    "uniprot_id": "Q9HCU8",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q15054": {
+    "uniprot_id": "Q15054",
+    "chembl_target_ids": [
+      "CHEMBL2260"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q7LG56": {
+    "uniprot_id": "Q7LG56",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P49642": {
+    "uniprot_id": "P49642",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q9NRF9": {
+    "uniprot_id": "Q9NRF9",
+    "chembl_target_ids": [
+      "CHEMBL3833525"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O15550": {
+    "uniprot_id": "O15550",
+    "chembl_target_ids": [
+      "CHEMBL2069164"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P45985": {
+    "uniprot_id": "P45985",
+    "chembl_target_ids": [
+      "CHEMBL2897"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P36896": {
+    "uniprot_id": "P36896",
+    "chembl_target_ids": [
+      "CHEMBL5310"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P27037": {
+    "uniprot_id": "P27037",
+    "chembl_target_ids": [
+      "CHEMBL5616"
+    ],
+    "n_compounds": 1,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "DIBOTERMIN ALFA"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL2109171",
+        "name": "DIBOTERMIN ALFA",
+        "max_phase": 4,
+        "action_type": "AGONIST",
+        "mechanism_of_action": "Activin receptor type-2A agonist"
+      }
+    ]
+  },
+  "P04049": {
+    "uniprot_id": "P04049",
+    "chembl_target_ids": [
+      "CHEMBL1906"
+    ],
+    "n_compounds": 7,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "ARQ-736",
+      "LGX-806",
+      "LY-3009120",
+      "REGORAFENIB",
+      "RG-7376",
+      "SORAFENIB TOSYLATE",
+      "XL-281"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL1946170",
+        "name": "REGORAFENIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1200485",
+        "name": "SORAFENIB TOSYLATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5314407",
+        "name": "ARQ-736",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545263",
+        "name": "LGX-806",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3577124",
+        "name": "LY-3009120",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545082",
+        "name": "RG-7376",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545027",
+        "name": "XL-281",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase RAF inhibitor"
+      }
+    ]
+  },
+  "Q15303": {
+    "uniprot_id": "Q15303",
+    "chembl_target_ids": [
+      "CHEMBL3009"
+    ],
+    "n_compounds": 9,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "AC-480",
+      "AFATINIB DIMALEATE",
+      "BMS-690514",
+      "CANERTINIB DIHYDROCHLORIDE",
+      "DACOMITINIB",
+      "DACOMITINIB ANHYDROUS",
+      "JNJ-26483327",
+      "NERATINIB",
+      "NERATINIB MALEATE"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL2105712",
+        "name": "AFATINIB DIMALEATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1645462",
+        "name": "AC-480",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3109738",
+        "name": "JNJ-26483327",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545396",
+        "name": "BMS-690514",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL545315",
+        "name": "CANERTINIB DIHYDROCHLORIDE",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2105719",
+        "name": "DACOMITINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2110732",
+        "name": "DACOMITINIB ANHYDROUS",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL180022",
+        "name": "NERATINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3989921",
+        "name": "NERATINIB MALEATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-4 inhibitor"
+      }
+    ]
+  },
+  "O14522": {
+    "uniprot_id": "O14522",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q9NZR2": {
+    "uniprot_id": "Q9NZR2",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O14686": {
+    "uniprot_id": "O14686",
+    "chembl_target_ids": [
+      "CHEMBL2189114"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O96017": {
+    "uniprot_id": "O96017",
+    "chembl_target_ids": [
+      "CHEMBL2527"
+    ],
+    "n_compounds": 2,
+    "max_clinical_phase": 2,
+    "drug_names": [
+      "PREXASERTIB",
+      "XL-844"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL3544936",
+        "name": "XL-844",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase Chk2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3544911",
+        "name": "PREXASERTIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Serine/threonine-protein kinase Chk2 inhibitor"
+      }
+    ]
+  },
+  "P39880": {
+    "uniprot_id": "P39880",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P21802": {
+    "uniprot_id": "P21802",
+    "chembl_target_ids": [
+      "CHEMBL4142"
+    ],
+    "n_compounds": 12,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "APRUTUMAB IXADOTIN",
+      "BEMARITUZUMAB",
+      "E-7090",
+      "FGFR INHIBITOR DEBIO 1347",
+      "HMPL-453",
+      "LUCITANIB",
+      "PALIFERMIN",
+      "PEMIGATINIB",
+      "REGORAFENIB",
+      "RG-1530",
+      "TG100-801",
+      "TRAFERMIN"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL1201821",
+        "name": "PALIFERMIN",
+        "max_phase": 4,
+        "action_type": "AGONIST",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 agonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1946170",
+        "name": "REGORAFENIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1980391",
+        "name": "RG-1530",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2220486",
+        "name": "LUCITANIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL403989",
+        "name": "TG100-801",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2108081",
+        "name": "TRAFERMIN",
+        "max_phase": 4,
+        "action_type": "AGONIST",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 agonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297522",
+        "name": "PEMIGATINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650293",
+        "name": "APRUTUMAB IXADOTIN",
+        "max_phase": 1,
+        "action_type": "BINDING AGENT",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 binding agent"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3686884",
+        "name": "E-7090",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3907479",
+        "name": "FGFR INHIBITOR DEBIO 1347",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650297",
+        "name": "HMPL-453",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4802165",
+        "name": "BEMARITUZUMAB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Fibroblast growth factor receptor 2 inhibitor"
+      }
+    ]
+  },
+  "P00533": {
+    "uniprot_id": "P00533",
+    "chembl_target_ids": [
+      "CHEMBL203"
+    ],
+    "n_compounds": 76,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "ABIVERTINIB",
+      "ABIVERTINIB MALEATE",
+      "AC-480",
+      "AEE-788",
+      "AFATINIB DIMALEATE",
+      "ALLITINIB",
+      "AMIVANTAMAB",
+      "AUMOLERTINIB",
+      "AV-412",
+      "AZD-3759",
+      "AZD-4769",
+      "BAFISONTAMAB",
+      "BMS-690514",
+      "BRIGATINIB",
+      "CANERTINIB DIHYDROCHLORIDE",
+      "CEP-32496",
+      "CETUXIMAB",
+      "CETUXIMAB SAROTALOCAN",
+      "CLN-081",
+      "CUDC-101",
+      "DACOMITINIB",
+      "DACOMITINIB ANHYDROUS",
+      "DEPATUXIZUMAB",
+      "DEPATUXIZUMAB MAFODOTIN",
+      "DULIGOTUZUMAB",
+      "EPITINIB",
+      "ERLOTINIB HYDROCHLORIDE",
+      "FALNIDAMOL",
+      "FIRMONERTINIB",
+      "FUTUXIMAB",
+      "GC1118",
+      "GEFITINIB",
+      "ICOTINIB",
+      "IMGATUZUMAB",
+      "JNJ-26483327",
+      "LAPATINIB DITOSYLATE",
+      "LAZERTINIB",
+      "LAZERTINIB MESYLATE",
+      "LOSATUXIZUMAB VEDOTIN",
+      "MAB-425",
+      "MATUZUMAB",
+      "MAVELERTINIB",
+      "MDX-447",
+      "MOBOCERTINIB",
+      "MOBOCERTINIB SUCCINATE",
+      "MODOTUXIMAB",
+      "NAQUOTINIB",
+      "NAZARTINIB",
+      "NECITUMUMAB",
+      "NERATINIB",
+      "NERATINIB MALEATE",
+      "NIMOTUZUMAB",
+      "OLMUTINIB",
+      "OSIMERTINIB",
+      "OSIMERTINIB MESYLATE",
+      "PANITUMUMAB",
+      "PD-0166285 HYDROCHLORIDE",
+      "PELITINIB",
+      "PF-06459988",
+      "PIMURUTAMAB",
+      "PKI-166",
+      "PUQUITINIB MESYLATE DIHYDRATE",
+      "PYROTINIB",
+      "RINDOPEPIMUT",
+      "ROCILETINIB",
+      "RUSERONTINIB",
+      "S-222611",
+      "SAPITINIB",
+      "SIMOTINIB",
+      "TAK-285",
+      "TESEVATINIB",
+      "THELIATINIB",
+      "TOMUZOTUXIMAB",
+      "TUXOBERTINIB",
+      "VARLITINIB",
+      "ZALUTUMUMAB"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL1201827",
+        "name": "PANITUMUMAB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1201577",
+        "name": "CETUXIMAB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1079742",
+        "name": "ERLOTINIB HYDROCHLORIDE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL939",
+        "name": "GEFITINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1201179",
+        "name": "LAPATINIB DITOSYLATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2105712",
+        "name": "AFATINIB DIMALEATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545063",
+        "name": "OSIMERTINIB MESYLATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1743047",
+        "name": "NECITUMUMAB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1645462",
+        "name": "AC-480",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1947204",
+        "name": "ALLITINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL422872",
+        "name": "AZD-4769",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL258940",
+        "name": "FALNIDAMOL",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2029988",
+        "name": "CEP-32496",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL598797",
+        "name": "CUDC-101",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3786343",
+        "name": "OLMUTINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5314410",
+        "name": "THELIATINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5314411",
+        "name": "EPITINIB",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3109738",
+        "name": "JNJ-26483327",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL6067986",
+        "name": "AV-412",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545196",
+        "name": "PD-0166285 HYDROCHLORIDE",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1963502",
+        "name": "PKI-166",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545200",
+        "name": "S-222611",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL1614725",
+        "name": "TAK-285",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4545915",
+        "name": "PUQUITINIB MESYLATE DIHYDRATE",
+        "max_phase": 1,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3647420",
+        "name": "PYROTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL587723",
+        "name": "AEE-788",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545311",
+        "name": "BRIGATINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2103842",
+        "name": "VARLITINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2408045",
+        "name": "SAPITINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545396",
+        "name": "BMS-690514",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545308",
+        "name": "ROCILETINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL607707",
+        "name": "PELITINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3544983",
+        "name": "TESEVATINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3787344",
+        "name": "NAZARTINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3353410",
+        "name": "OSIMERTINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL545315",
+        "name": "CANERTINIB DIHYDROCHLORIDE",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL180022",
+        "name": "NERATINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2105719",
+        "name": "DACOMITINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545235",
+        "name": "SIMOTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2107861",
+        "name": "ZALUTUMUMAB",
+        "max_phase": 3,
+        "action_type": "ANTAGONIST",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 antagonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2108038",
+        "name": "MATUZUMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2109390",
+        "name": "MAB-425",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2109391",
+        "name": "MDX-447",
+        "max_phase": 2,
+        "action_type": "CROSS-LINKING AGENT",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 cross-linking agent"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2109389",
+        "name": "IMGATUZUMAB",
+        "max_phase": 2,
+        "action_type": "ANTAGONIST",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 antagonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2108359",
+        "name": "NIMOTUZUMAB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2109388",
+        "name": "FUTUXIMAB",
+        "max_phase": 3,
+        "action_type": "ANTAGONIST",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 antagonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3707277",
+        "name": "DEPATUXIZUMAB MAFODOTIN",
+        "max_phase": 3,
+        "action_type": "BINDING AGENT",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 binding agent"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3137345",
+        "name": "DULIGOTUZUMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2110732",
+        "name": "DACOMITINIB ANHYDROUS",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3989921",
+        "name": "NERATINIB MALEATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4298088",
+        "name": "CETUXIMAB SAROTALOCAN",
+        "max_phase": 2,
+        "action_type": "BINDING AGENT",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 binding agent"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297258",
+        "name": "FIRMONERTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3786098",
+        "name": "PF-06459988",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3707294",
+        "name": "DEPATUXIZUMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3989970",
+        "name": "MAVELERTINIB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3663929",
+        "name": "NAQUOTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297842",
+        "name": "TOMUZOTUXIMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3623290",
+        "name": "AZD-3759",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4761468",
+        "name": "AUMOLERTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2087361",
+        "name": "ICOTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297866",
+        "name": "ABIVERTINIB MALEATE",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297865",
+        "name": "ABIVERTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3678958",
+        "name": "RUSERONTINIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650279",
+        "name": "TUXOBERTINIB",
+        "max_phase": 1,
+        "action_type": "NEGATIVE ALLOSTERIC MODULATOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 negative allosteric modulator"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650281",
+        "name": "CLN-081",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650290",
+        "name": "GC1118",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4297774",
+        "name": "AMIVANTAMAB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2107863",
+        "name": "RINDOPEPIMUT",
+        "max_phase": 3,
+        "action_type": "VACCINE ANTIGEN",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 vaccine antigen"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650319",
+        "name": "MOBOCERTINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3989988",
+        "name": "MODOTUXIMAB",
+        "max_phase": 3,
+        "action_type": "ANTAGONIST",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 antagonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4558324",
+        "name": "LAZERTINIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4594549",
+        "name": "PIMURUTAMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4594472",
+        "name": "BAFISONTAMAB",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4802239",
+        "name": "MOBOCERTINIB SUCCINATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL6068478",
+        "name": "LAZERTINIB MESYLATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Epidermal growth factor receptor erbB1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4594515",
+        "name": "LOSATUXIZUMAB VEDOTIN",
+        "max_phase": 2,
+        "action_type": "BINDING AGENT",
+        "mechanism_of_action": "Epidermal growth factor receptor binding agent"
+      }
+    ]
+  },
+  "Q03112": {
+    "uniprot_id": "Q03112",
+    "chembl_target_ids": [
+      "CHEMBL5214865"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q04771": {
+    "uniprot_id": "Q04771",
+    "chembl_target_ids": [
+      "CHEMBL5903"
+    ],
+    "n_compounds": 4,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "DIBOTERMIN ALFA",
+      "EPTOTERMIN ALFA",
+      "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+      "PACRITINIB CITRATE"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL2108594",
+        "name": "EPTOTERMIN ALFA",
+        "max_phase": 4,
+        "action_type": "AGONIST",
+        "mechanism_of_action": "Activin receptor type-1 agonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL2109171",
+        "name": "DIBOTERMIN ALFA",
+        "max_phase": 4,
+        "action_type": "AGONIST",
+        "mechanism_of_action": "Activin receptor type-1 agonist"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL6068336",
+        "name": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Activin receptor type-1 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5095049",
+        "name": "PACRITINIB CITRATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Activin receptor type-1 inhibitor"
+      }
+    ]
+  },
+  "Q9BX63": {
+    "uniprot_id": "Q9BX63",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q15911": {
+    "uniprot_id": "Q15911",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "P55287": {
+    "uniprot_id": "P55287",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "O00482": {
+    "uniprot_id": "O00482",
+    "chembl_target_ids": [
+      "CHEMBL3544"
+    ],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  },
+  "Q00534": {
+    "uniprot_id": "Q00534",
+    "chembl_target_ids": [
+      "CHEMBL2508"
+    ],
+    "n_compounds": 7,
+    "max_clinical_phase": 4,
+    "drug_names": [
+      "ABEMACICLIB",
+      "ALVOCIDIB",
+      "RIBOCICLIB",
+      "RIBOCICLIB SUCCINATE",
+      "TRILACICLIB",
+      "TRILACICLIB DIHYDROCHLORIDE",
+      "UCN-01"
+    ],
+    "compounds": [
+      {
+        "molecule_chembl_id": "CHEMBL3894860",
+        "name": "TRILACICLIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3301610",
+        "name": "ABEMACICLIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL574737",
+        "name": "UCN-01",
+        "max_phase": 2,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL428690",
+        "name": "ALVOCIDIB",
+        "max_phase": 3,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3545110",
+        "name": "RIBOCICLIB",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL3707266",
+        "name": "RIBOCICLIB SUCCINATE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL4650272",
+        "name": "TRILACICLIB DIHYDROCHLORIDE",
+        "max_phase": 4,
+        "action_type": "INHIBITOR",
+        "mechanism_of_action": "Cyclin-dependent kinase 6 inhibitor"
+      }
+    ]
+  },
+  "P51826": {
+    "uniprot_id": "P51826",
+    "chembl_target_ids": [],
+    "n_compounds": 0,
+    "max_clinical_phase": 0,
+    "drug_names": [],
+    "compounds": []
+  }
+}

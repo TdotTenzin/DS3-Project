@@ -1,0 +1,1215 @@
+{
+  "_snapshot": {
+    "note": "Real API responses, saved for offline use. Not invented data.",
+    "disease_id": "MONDO_0005192",
+    "disease_name": "Exocrine pancreatic carcinoma",
+    "trials_query": "pancreatic cancer",
+    "fetched_at": "2026-12-25T22:58:08.151378+00:00"
+  },
+  "disease_studies": {
+    "totalCount": 5173,
+    "studies": [
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07733674",
+            "briefTitle": "Study of 203Pb-RMX-VH-PIB Dosimetry and Biodistribution in Patients With Glioblastoma Multiform (GBM) and Pancreatic Ductal Adenocarcinoma (PDAC)"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Radiomedix, Inc."
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07873606",
+            "briefTitle": "Histotripsy x Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "The University of Hong Kong"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT03977233",
+            "briefTitle": "Tumor Subtypes in Subjects on FOLFIRINOX With Non-Metastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "UNC Lineberger Comprehensive Cancer Center"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT05600933",
+            "briefTitle": "Prospective Procurement of Tumor Tissue to Identify Novel Therapeutic Targets and Study the Tumor Microenvironment"
+          },
+          "statusModule": {
+            "overallStatus": "ENROLLING_BY_INVITATION"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "National Cancer Institute (NCI)"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02943733",
+            "briefTitle": "Safety of TAS-102 in Combination With Temozolomide for Metastatic Pancreatic NETs"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "University of Wisconsin, Madison"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07557849",
+            "briefTitle": "Multicentric Database for KRAS Mutant Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Fudan University"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01094626",
+            "briefTitle": "Secretin-enhanced Magnetic Resonance Imaging (S-MRI) for Pancreatic Cancer Detection"
+          },
+          "statusModule": {
+            "overallStatus": "WITHDRAWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Elizabeth Hecht"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01389440",
+            "briefTitle": "Efficacy and Safety of a Neoadjuvant Treatment in Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Grupo Espanol Multidisciplinario del Cancer Digestivo"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02902484",
+            "briefTitle": "Study of Nintedanib and Chemotherapy for Advanced Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "University of Texas Southwestern Medical Center"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01121848",
+            "briefTitle": "Randomized Study With Oxaliplatin in 2nd Line Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Sanofi"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE3"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT05608538",
+            "briefTitle": "Evaluation of Nutritional Scores as Predictive Factors of Postoperative Outcome After Pancreatic Surgery"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Universita di Verona"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT05794048",
+            "briefTitle": "METabolic PROFILE of Hepatocarcinoma and Pancreatic Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "UNKNOWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Assistance Publique - H\u00f4pitaux de Paris"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04140526",
+            "briefTitle": "Safety, PK and Efficacy of ONC-392 in Monotherapy and in Combination of Anti-PD-1 in Advanced Solid Tumors and NSCLC"
+          },
+          "statusModule": {
+            "overallStatus": "ACTIVE_NOT_RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "OncoC4, Inc."
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01188785",
+            "briefTitle": "Phase I - Escalating Dose Study of siG12D LODER (Local Drug EluteR) in Patients With Locally Advanced Adenocarcinoma of the Pancreas, and a Single Dose Study of siG12D LODER (Local Drug EluteR) in Patients With Non-operable Adenocarcinoma of the Pancreas"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Silenseed Ltd"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01191138",
+            "briefTitle": "Gastric Emptying After Infracolic or Supracolic Gastrojejunostomy Following Pancreaticoduodenectomy"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Asian Institute of Gastroenterology, India"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04678648",
+            "briefTitle": "A Trial of RSC-1255 for Treatment of Patients With Advanced Malignancies"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "RasCal Therapeutics, Inc."
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT06026943",
+            "briefTitle": "Alpha Radiation Emitters for the Treatment of Pancreatic Cancer for the Treatment of Locally Advanced Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Alpha Tau Medical LTD."
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00581815",
+            "briefTitle": "Spectroscopy With Surface Coils and Decoupling"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Memorial Sloan Kettering Cancer Center"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01984658",
+            "briefTitle": "A Prospective, Open Phase I Study to Investigate the Tolerability and Efficacy of ALECSAT to Pancreas Cancer Patients"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "CytoVac A/S"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00830778",
+            "briefTitle": "Reduced Pancreatic Fistula Rate Following Pancreaticoduodenectomy: Trial on Pancreaticogastrostomy Versus Pancreaticojejunostomy"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Baki Topal"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE3"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01455311",
+            "briefTitle": "Evaluation of Image-guided Brushing of Pancreatic Cyst Wall in Diagnosis of Cystic Pancreatic Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "H. Lee Moffitt Cancer Center and Research Institute"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT06282809",
+            "briefTitle": "The HistoSonics Edison\u2122 System for Treatment of Pancreatic Adenocarcinoma Using Histotripsy"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "HistoSonics, Inc."
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07497204",
+            "briefTitle": "Splenic Artery Infusion Chemotherapy vs Systemic Chemotherapy in Advanced Pancreatic Body/Tail Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00026338",
+            "briefTitle": "Gemcitabine With/Out Erlotinib in Unresectable Locally Advanced/Metastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "NCIC Clinical Trials Group"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE3"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01050283",
+            "briefTitle": "A Study to Evaluate [18F]-FDG PET (Fluorodeoxyglucose-positron) in Patients With Pancreatic Cancer (MK-0000-144)"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Merck Sharp & Dohme LLC"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02900677",
+            "briefTitle": "Developing Prehabilitation Program in Patients With Operable Pancreatic Cancer Perioperatively and Following Surgery"
+          },
+          "statusModule": {
+            "overallStatus": "UNKNOWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "National Taiwan University Hospital"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01256034",
+            "briefTitle": "Effects of Preoperative Immunonutrition in Patients Undergoing Pancreaticoduodenectomy"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Chiba University"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE4"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00813163",
+            "briefTitle": "Study of PEP02 as a Second Line Therapy for Metastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "PharmaEngine"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00900016",
+            "briefTitle": "Studying Fibroblast Activity in Patients With Localized Pancreatic Cancer Undergoing Surgery"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Fox Chase Cancer Center"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07094204",
+            "briefTitle": "A Study to Find a Suitable Dose of ASP5834 in Adults With Solid Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Astellas Pharma Inc"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT06469138",
+            "briefTitle": "A Study to Investigate 14C-bemcentinib in Healthy Male Subjects"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "BerGenBio ASA"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT03340844",
+            "briefTitle": "Role of CTC\u00b4s Spread During Pancreaticoduodenectomy in Patients With Pancreatic and Periampullary Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Fundaci\u00f3n P\u00fablica Andaluza para la gesti\u00f3n de la Investigaci\u00f3n en Sevilla"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04975516",
+            "briefTitle": "Standard of Care Chemotherapy With or Without Stereotactic Body Radiation Therapy for Oligometastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Mayo Clinic"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT05070247",
+            "briefTitle": "A Study of TAK-500 With or Without Pembrolizumab in Adults With Select Locally Advanced or Metastatic Solid Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Takeda"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07087392",
+            "briefTitle": "Inverted-\u03a9 Anastomosis in Laparoscopic Duodenum-Preserving Pancreatic Head Resection or Laparoscopic Central Pancreatectomy"
+          },
+          "statusModule": {
+            "overallStatus": "NOT_YET_RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "West China Hospital"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT07064447",
+            "briefTitle": "Spanish Registry of Direct Cholangiopancreatoscopy by Single Operator"
+          },
+          "statusModule": {
+            "overallStatus": "NOT_YET_RECRUITING"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Germans Trias i Pujol Hospital"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04902144",
+            "briefTitle": "Clinical Outcomes for Offering Genetic Testing in a Tiered Approach"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Fred Hutchinson Cancer Center"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT01598584",
+            "briefTitle": "Mirtazapine Plus Gemcitabine Versus Gemcitabine in Metastasis Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "WITHDRAWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Tianjin Medical University Cancer Institute and Hospital"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2",
+              "PHASE3"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT03948763",
+            "briefTitle": "A Study of mRNA-5671/V941 as Monotherapy and in Combination With Pembrolizumab (V941-001)"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Merck Sharp & Dohme LLC"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02669914",
+            "briefTitle": "MEDI4736 (Durvalumab) in Patients With Brain Metastasis From Epithelial-derived Tumors"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Washington University School of Medicine"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT05528614",
+            "briefTitle": "Evaluation of the Results of Simultaneous Pancreatic and Hepatic Resections for Metastatic Neuroendocrine Tumors."
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "University Hospital, Strasbourg, France"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02259114",
+            "briefTitle": "A Dose-Finding Study of Birabresib (MK-8628), a Small Molecule Inhibitor of the Bromodomain and Extra-Terminal (BET) Proteins, in Adults With Selected Advanced Solid Tumors (MK-8628-003)"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Oncoethix GmbH, a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00059982",
+            "briefTitle": "Perifosine in Treating Patients With Locally Advanced, Unresectable, or Metastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Eastern Cooperative Oncology Group"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00919282",
+            "briefTitle": "Gemcitabine (GFF) in Patients With Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "CONKO-Studiengruppe"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT06017323",
+            "briefTitle": "Proglumide With Gemcitabine and Nab-Paclitaxel in PatientsWith Metastatic Pancreatic Ductal Adenocarcinoma"
+          },
+          "statusModule": {
+            "overallStatus": "WITHDRAWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Georgetown University"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04027088",
+            "briefTitle": "Effect of Preoperative Immunonutrition in Upper Digestive Tract"
+          },
+          "statusModule": {
+            "overallStatus": "UNKNOWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Complexo Hospitalario Universitario de A Coru\u00f1a"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "NA"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00597129",
+            "briefTitle": "Safety and Efficacy Study of 90Y-hPAM4 at Different Doses"
+          },
+          "statusModule": {
+            "overallStatus": "COMPLETED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Gilead Sciences"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00012246",
+            "briefTitle": "Vaccine Therapy in Treating Patients With Cancer of the Gastrointestinal Tract"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "The University of Texas Medical Branch, Galveston"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE2"
+            ]
+          }
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT02446379",
+            "briefTitle": "Use of the EnLightTM and LightPathTM Imaging Systems in Gastrointestinal Tumour Surgery"
+          },
+          "statusModule": {
+            "overallStatus": "WITHDRAWN"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Lightpoint Medical Limited"
+            }
+          },
+          "designModule": {}
+        }
+      },
+      {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT00662688",
+            "briefTitle": "Chemotherapy With or Without Dalteparin in Treating Patients With Metastatic Pancreatic Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "TERMINATED"
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "GERCOR - Multidisciplinary Oncology Cooperative Group"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE3"
+            ]
+          }
+        }
+      }
+    ],
+    "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4enTuXv_E"
+  },
+  "intervention_queries": {
+    "\"ADAGRASIB\" OR \"SOTORASIB\"": {
+      "totalCount": 9,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT06024174",
+              "briefTitle": "A Study of BMS-986466 With Adagrasib With or Without Cetuximab in Participants With Kirsten Rat Sarcoma Virus Glycine 12 to Cysteine (KRAS G12C)-Mutant Solid Tumors"
+            },
+            "statusModule": {
+              "overallStatus": "TERMINATED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Bristol-Myers Squibb"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE1",
+                "PHASE2"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnj6XuPsw"
+    },
+    "\"CONTUSUGENE LADENOVEC\" OR \"EPRENETAPOPT\"": {
+      "totalCount": 0,
+      "studies": []
+    },
+    "\"DIBOTERMIN ALFA\"": {
+      "totalCount": 0,
+      "studies": []
+    },
+    "\"ARQ-736\" OR \"LGX-806\" OR \"LY-3009120\" OR \"REGORAFENIB\" OR \"RG-7376\" OR \"SORAFENIB TOSYLATE\" OR \"XL-281\"": {
+      "totalCount": 20,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT03878524",
+              "briefTitle": "Serial Measurements of Molecular and Architectural Responses to Therapy (SMMART) PRIME Trial"
+            },
+            "statusModule": {
+              "overallStatus": "TERMINATED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "OHSU Knight Cancer Institute"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE1"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnTuTuv0w"
+    },
+    "\"AC-480\" OR \"AFATINIB DIMALEATE\" OR \"BMS-690514\" OR \"CANERTINIB DIHYDROCHLORIDE\" OR \"DACOMITINIB\" OR \"DACOMITINIB ANHYDROUS\" OR \"JNJ-26483327\" OR \"NERATINIB\" OR \"NERATINIB MALEATE\"": {
+      "totalCount": 10,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT03878524",
+              "briefTitle": "Serial Measurements of Molecular and Architectural Responses to Therapy (SMMART) PRIME Trial"
+            },
+            "statusModule": {
+              "overallStatus": "TERMINATED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "OHSU Knight Cancer Institute"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE1"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnTuTuv0w"
+    },
+    "\"PREXASERTIB\" OR \"XL-844\"": {
+      "totalCount": 0,
+      "studies": []
+    },
+    "\"APRUTUMAB IXADOTIN\" OR \"BEMARITUZUMAB\" OR \"E-7090\" OR \"FGFR INHIBITOR DEBIO 1347\" OR \"HMPL-453\" OR \"LUCITANIB\" OR \"PALIFERMIN\" OR \"PEMIGATINIB\" OR \"REGORAFENIB\" OR \"RG-1530\" OR \"TG100-801\" OR \"TRAFERMIN\"": {
+      "totalCount": 12,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT05216120",
+              "briefTitle": "Pemigatinib in Subjects With Adenosquamous Carcinoma of the Pancreas"
+            },
+            "statusModule": {
+              "overallStatus": "WITHDRAWN"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "HonorHealth Research Institute"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE2"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnTqUvvkw"
+    },
+    "\"ABIVERTINIB\" OR \"ABIVERTINIB MALEATE\" OR \"AC-480\" OR \"AEE-788\" OR \"AFATINIB DIMALEATE\" OR \"ALLITINIB\" OR \"AMIVANTAMAB\" OR \"AUMOLERTINIB\" OR \"AV-412\" OR \"AZD-3759\" OR \"AZD-4769\" OR \"BAFISONTAMAB\" OR \"BMS-690514\" OR \"BRIGATINIB\" OR \"CANERTINIB DIHYDROCHLORIDE\" OR \"CEP-32496\" OR \"CETUXIMAB\" OR \"CETUXIMAB SAROTALOCAN\" OR \"CLN-081\" OR \"CUDC-101\"": {
+      "totalCount": 70,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT07349537",
+              "briefTitle": "Study of RMC-5127 in Patients With Advanced KRAS G12V-Mutant Solid Tumors"
+            },
+            "statusModule": {
+              "overallStatus": "RECRUITING"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Revolution Medicines, Inc."
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE1"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4TlTySufE"
+    },
+    "\"DIBOTERMIN ALFA\" OR \"EPTOTERMIN ALFA\" OR \"MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE\" OR \"PACRITINIB CITRATE\"": {
+      "totalCount": 0,
+      "studies": []
+    },
+    "\"ABEMACICLIB\" OR \"ALVOCIDIB\" OR \"RIBOCICLIB\" OR \"RIBOCICLIB SUCCINATE\" OR \"TRILACICLIB\" OR \"TRILACICLIB DIHYDROCHLORIDE\" OR \"UCN-01\"": {
+      "totalCount": 16,
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT03878524",
+              "briefTitle": "Serial Measurements of Molecular and Architectural Responses to Therapy (SMMART) PRIME Trial"
+            },
+            "statusModule": {
+              "overallStatus": "TERMINATED"
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "OHSU Knight Cancer Institute"
+              }
+            },
+            "designModule": {
+              "phases": [
+                "PHASE1"
+              ]
+            }
+          }
+        }
+      ],
+      "nextPageToken": "ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnTuTuv0w"
+    }
+  }
+}

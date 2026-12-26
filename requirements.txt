@@ -1,0 +1,17 @@
+# Python packages this project needs.
+# Versions are pinned on purpose: "it worked last week" is how solo projects die.
+# These exact versions were installed and tested together on 2026-12-25.
+#
+# Install with:  pip install -r requirements.txt
+
+pandas==3.1.2
+numpy==2.5.5
+requests==2.34.2
+scikit-learn==1.10.0
+streamlit==1.69.0
+pyarrow==26.0.1
+altair==6.4.0
+
+# Development tools (code style checker and test runner)
+ruff==0.17.8
+pytest==9.2.0
